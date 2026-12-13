@@ -1,5 +1,11 @@
 SuperSmartClient brings Siemens Unified panels together in one compact workspace.
 
+## New in 1.0.3
+
+- Fixed an intermittent hang on Linux when a termination signal arrived
+  while the workspace was running. The workspace now closes through its
+  normal event loop.
+
 ## New in 1.0.2
 
 - **Panels appear much sooner.** A connection is now handled the moment the
